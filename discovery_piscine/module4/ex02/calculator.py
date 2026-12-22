@@ -1,0 +1,7 @@
+i=int(input("Give me the first number:"))
+y=int(input("Give me the second number:"))
+print("Thank you!",end="\n")
+print(i,"+",y,"=",i+y,end="\n")
+print(i,"-",y,"=",i-y,end="\n")
+print(i,"/",y,"=",int(i/y),end="\n")
+print(i,"*",y,"=",i*y,end="\n")
